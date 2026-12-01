@@ -1,0 +1,81 @@
+@import url('tokens.css');
+@import url('base.css');
+
+/* Cabecera */
+.cabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--espacio-m);
+    flex-wrap: wrap;
+    padding: var(--espacio-m) var(--espacio-l);
+    background: var(--color-superficie);
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.logo {
+    font-size: var(--tamano-logo);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: var(--color-primario);
+}
+
+/* Punto turquesa tras el nombre */
+.logo::after {
+    content: ".";
+    color: var(--color-acento);
+}
+
+.menu,
+.cuenta {
+    display: flex;
+    gap: var(--espacio-s);
+}
+
+/* Botones de la cabecera (de momento no hacen nada) */
+.cabecera button {
+    padding: var(--espacio-s) var(--espacio-m);
+    border: 1px solid transparent;
+    border-radius: var(--radio);
+    background: transparent;
+    color: var(--color-texto);
+    transition: background 0.15s, border-color 0.15s;
+}
+
+.cabecera button:hover {
+    background: var(--color-fondo);
+}
+
+.cabecera button.destacado {
+    background: var(--color-primario);
+    color: var(--color-superficie);
+}
+
+.cabecera button.destacado:hover {
+    background: var(--color-primario-hover);
+}
+
+.menu button {
+    border-radius: 0;
+    border-bottom: 2px solid transparent;
+}
+
+.menu button:hover {
+    background-color: transparent;
+    border-bottom-color: var(--color-primario);
+}
+/* Parte principal */
+.principal {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--espacio-l);
+}
+
+.mensaje {
+    font-size: var(--tamano-mensaje);
+    font-weight: 500;
+    text-align: center;
+    color: var(--color-texto-suave);
+}
