@@ -1,7 +1,7 @@
 :root {
     /* Colores */
-    --color-primario: #312e81;       /* índigo oscuro: identidad principal */
-    --color-primario-hover: #3f3cae;
+    --color-primario: #3672df;       
+    --color-primario-hover: #2a66d4;
     --color-acento: #14b8a6;         /* turquesa: detalles y futura gamificación */
     --color-fondo: #fafafa;
     --color-superficie: #ffffff;
