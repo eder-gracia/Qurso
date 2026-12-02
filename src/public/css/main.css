@@ -39,11 +39,9 @@
     border-radius: var(--radio);
     background: transparent;
     color: var(--color-texto);
+    border-radius: 0;
+    border-bottom: 2px solid transparent;
     transition: background 0.15s, border-color 0.15s;
-}
-
-.cabecera button:hover {
-    background: var(--color-fondo);
 }
 
 .cabecera button.destacado {
@@ -55,12 +53,7 @@
     background: var(--color-primario-hover);
 }
 
-.menu button {
-    border-radius: 0;
-    border-bottom: 2px solid transparent;
-}
-
-.menu button:hover {
+.cabecera button:hover {
     background-color: transparent;
     border-bottom-color: var(--color-primario);
 }
