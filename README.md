@@ -1,52 +1,57 @@
 # Qurso
 
-Plataforma web para practicar programación de forma divertida, pensada para estudiantes de ciclos formativos de informática (DAW, DAM, ASIR y SMR).
-
-Proyecto en desarrollo. Trabajo de Fin de Grado de 2º DAW · CPIFP Los Enlaces (Zaragoza) · Curso 2026-2027
-
----
+Plataforma web para mejorar tu aprendizaje en programación con ejercicios, puntos y rachas. Trabajo de Fin de Grado de 2º DAW (CPIFP Los Enlaces).
 
 ## ¿Qué es Qurso?
 
-Qurso te ayuda a practicar con ejercicios que van de más fácil a más difícil, y te motiva con puntos, rachas y niveles, como si fuera un juego.
-
-Lo que lo hace diferente: **corrige tu código automáticamente probando que funciona**, no solo comparando lo que has escrito con una solución.
+Una web donde los estudiantes de ciclos formativos de informática (DAW, DAM, ASIR, SMR) practican con ejercicios de dificultad progresiva. Cada ejercicio se corrige automáticamente y da puntos, para que practicar sea más motivador.
 
 ## ¿Cómo funciona?
 
-1. **Te registras** y entras con tu cuenta.
-2. **Eliges un módulo.** De momento, Programación.
-3. **Resuelves ejercicios** de dificultad creciente: lees el enunciado y escribes tu código.
-4. **Qurso lo corrige al instante.** Ejecuta tu código con varias pruebas y te dice cuáles has superado.
-5. **Ganas puntos.** Según las pruebas superadas sumas puntos, subes de nivel y mantienes tu racha de días practicando.
-6. **Ves tu progreso** en cada módulo.
+1. El alumno se registra e inicia sesión.  
+2. Elige un módulo (de momento, Programación) y un ejercicio.  
+3. Escribe su código en JavaScript y lo envía.  
+4. Qurso lo ejecuta con unas pruebas y comprueba si **funciona** (no solo si el texto es igual).  
+5. Le muestra el resultado (correcto, incorrecto o error), le da puntos y actualiza su racha.  
+6. El profesor puede crear ejercicios y sus pruebas.
 
-## Qué incluirá la primera versión
+## Primera versión (MVP)
 
-- Registro e inicio de sesión
-- Ejercicios de Programación, organizados por dificultad
-- Corrección automática del código
-- Puntos, niveles y rachas
-- Seguimiento del progreso
+- Registro, inicio y cierre de sesión.  
+- Módulo de Programación con ejercicios por dificultad.  
+- Corrección automática de código JavaScript.  
+- Puntos y racha diaria.  
+- Rol de profesor para gestionar ejercicios.
 
-Más adelante se podrán añadir otros módulos, como Lenguajes de Marcas o Bases de Datos.
+Quedan para más adelante: nivel, progreso por módulo, otros módulos y otros lenguajes.
+
+## Tecnologías
+
+Laravel (PHP), MySQL, HTML/CSS y Docker.
+
+## Cómo ponerlo en marcha
+
+Necesitas tener instalado Docker Desktop y Git.
+
+```sh
+git clone https://github.com/eder-gracia/Qurso.git
+cd Qurso
+
+docker compose up -d
+```
+
+Web: [http\://localhost:8080](http://localhost:8080)
+
+- phpMyAdmin: [http\://localhost:8081](http://localhost:8081)
+
+Más detalle en [docs/docker.md](http://docs/docker.md).
+
+## Estado
+
+En desarrollo. Hecho: análisis de requisitos, diagrama E-R, modelo lógico, diagrama de clases y entorno Docker. En marcha: la web (HTML/CSS) y las funciones del MVP.
 
 ## Equipo
 
-- Eder Gracia Carmona
-- Arturo Moya Millán
-
-Tutor: Oscar Ariño · Entrega: junio de 2027
-
----
-
-## Instalación
-
-Instalación
-Qurso funciona con Docker: un único comando arranca la aplicación (Laravel), el servidor web, la base de datos (MySQL) y phpMyAdmin, sin instalar nada más en tu ordenador.
-
-Necesitas: Docker Desktop (en Windows, con WSL 2) y Git.
-
-Una vez arrancado:
-Aplicación: http://localhost:8080/
-phpMyAdmin: http://localhost:8081/
+- Eder Gracia Carmona  
+- Arturo Moya Millán  
+- Tutor: Oscar Ariño
