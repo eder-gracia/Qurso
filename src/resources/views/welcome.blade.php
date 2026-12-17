@@ -13,70 +13,71 @@
 <body>
 
     <header>
-        <button class="boton__inicio">Iniciar sesión</button>
-        <button class="boton__registro">Registrate →</button>
+        <button class="boton--inicio">Iniciar sesión</button>
+        <button class="boton--registro">Registrate →</button>
     </header>
 
     <main class="principal">
-        <p class="mensaje__comentario">// aprende programando</p>
+        <p class="mensaje mensaje--comentario">// aprende programando</p>
         <br>
 
         <h1 class="titulo">Qurso.</h1>
         <br>
 
-        <p class="mensaje__negrita">Practica programación y recibe la corrección al instante.</p>
+        <p class="mensaje mensaje--negrita">Practica programación y recibe la corrección al instante.</p>
         <br>
 
-        <p class="mensaje__gris">No comparamos texto, ejecutamos tu código</p>
+        <p class="mensaje mensaje--gris">No comparamos texto, ejecutamos tu código</p>
         <br>
 
         <button class="boton">Empezar un curso</button>
 
         <br>
-        <button class="boton__secundario">Ver cómo funciona</button>
+        <button class="boton boton--secundario">Ver cómo funciona</button>
 
         <br>
 
-        <div class="imagen_codigo">Aqui va la imagen codigo</div>
+        <div class="imagen imagen--codigo">Aqui va la imagen codigo</div>
     </main>
 
     <div class="diferencia">
         <h3>Hacemos algo mas que un test</h3>
-        <div class="info__diferencia">Corregimos lo que hace tu codigo</div>
+        <div class="diferencia__info">Corregimos lo que hace tu codigo</div>
         <br>
-        <div class="info__diferencia">Corregimos lo que hace tu codigo</div>
+        <div class="diferencia__info">Corregimos lo que hace tu codigo</div>
         <br>
-        <div class="info__diferencia">Corregimos lo que hace tu codigo</div>
+        <div class="diferencia__info">Corregimos lo que hace tu codigo</div>
         <br>
-        <div class="info__diferencia">Corregimos lo que hace tu codigo</div>
+        <div class="diferencia__info">Corregimos lo que hace tu codigo</div>
     </div>
 
     <div class="como">
         <h3>Asi lo hacemos: 3 pasos</h3>
-        <div class="info__como">01. Tu eliges un ejercicio</div>
-        <div class="info__como">02. Escribes tu codigo</div>
-        <div class="info__como">03. Ejecutamos para probarlo</div>
+        <div class="como__info">01. Tu eliges un ejercicio</div>
+        <div class="como__info">02. Escribes tu codigo</div>
+        <div class="como__info">03. Ejecutamos para probarlo</div>
     </div>
 
-    <div class="para-quien">
+    <div class="quien">
         <h3>Lo hacemos para estudiantes de programación</h3>
         <br>
 
-        <div class="info__quien">DAW</div>
+        <div class="quien__info">DAW</div>
         <br>
-        <div class="info__quien">DAM</div>
+        <div class="quien__info">DAM</div>
         <br>
-        <p class="mensaje__gris">Empezamos con JavaScript y añadiremos mas lenguajes</p>
+        <p class="mensaje mensaje--gris">Empezamos con JavaScript y añadiremos mas lenguajes</p>
         <br>
     </div>
 
     <div class="propuesta">
         <h2>¿Practicamos?</h2>
-        <button class="boton__empezar">Empezar mi primer ejercicio</button>
+        <button class="boton boton--empezar">Empezar mi primer ejercicio</button>
     </div>
 
     <footer class="pie">
-        <p class="mensaje__pie">Somos Eder Gracia y Arturo Moya, estudiantes de 2º de DAW en CPIFP Los Enlaces. Qurso es
+        <p class="mensaje mensaje--pie">Somos Eder Gracia y Arturo Moya, estudiantes de 2º de DAW en CPIFP Los Enlaces.
+            Qurso es
             nuestro TFG</p>
         <a class="link__ayuda">Ayuda</a>
         <a class="link__contacto">Contacto</a>
