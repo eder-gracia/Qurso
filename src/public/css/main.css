@@ -1,2 +1,14 @@
 @import url('tokens.css');
 @import url('base.css');
+
+
+/*cabecera*/
+
+header{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--espacio-m);
+    margin: var(--espacio-m);
+}
+

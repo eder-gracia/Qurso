@@ -1,24 +1,83 @@
-:root {
-    /* Colores */
-    --color-primario: #3672df;       
-    --color-primario-hover: #2a66d4;
-    --color-acento: #14b8a6;         /* turquesa: detalles y futura gamificación */
-    --color-fondo: #fafafa;
-    --color-superficie: #ffffff;
-    --color-texto: #111827;
-    --color-texto-suave: #6b7280;
-    --color-borde: #e5e7eb;
+/* ===== Fuentes (archivos en public/fonts, descargados de Fontsource, licencia OFL) ===== */
+@font-face {
+    font-family: "Unbounded";
+    src: url("../fonts/unbounded-latin-wght-normal.woff2") format("woff2");
+    font-weight: 200 900;
+    font-display: swap;
+}
 
-    /* Tipografía: fuentes del sistema (sin descargas, rápidas y limpias) */
-    --fuente-base: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+@font-face {
+    font-family: "Hanken Grotesk";
+    src: url("../fonts/hanken-grotesk-latin-wght-normal.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Martian Mono";
+    src: url("../fonts/martian-mono-latin-wght-normal.woff2") format("woff2");
+    font-weight: 100 800;
+    font-display: swap;
+}
+
+:root {
+    /* ===== Colores de marca ===== */
+    --color-primario: #3672df;          /* azul Qurso: botones y enlaces (texto blanco encima: 4.5:1) */
+    --color-primario-hover: #2a66d4;
+    --color-primario-suave: #e6eefc;    /* fondos de chips y etiquetas en azul */
+    --color-acento: #ff7a1a;            /* naranja "chispa": punto del logo, rachas y puntos. Solo de fondo o de adorno, nunca como texto sobre blanco */
+    --color-acento-suave: #fff1e6;
+
+    /* ===== Neutros (con un toque de azul para que no sean grises planos) ===== */
+    --color-fondo: #f6f7fb;
+    --color-superficie: #ffffff;
+    --color-tinta: #0f1b3d;             /* el oscuro de la marca: texto fuerte, bordes y sombras duras */
+    --color-texto: #0f1b3d;
+    --color-texto-suave: #4b5675;
+    --color-borde: #dde2ee;
+
+    /* ===== Resultado de un intento (los tres valores del ENUM) ===== */
+    --color-correcto: #15803d;
+    --color-correcto-fondo: #dcfce7;
+    --color-incorrecto: #b91c1c;
+    --color-incorrecto-fondo: #fee2e2;
+    --color-error: #7e22ce;             /* el código ni se pudo ejecutar: distinto de "incorrecto" */
+    --color-error-fondo: #f3e8ff;
+
+    /* ===== Editor de código (tema oscuro) ===== */
+    --editor-fondo: #0b1530;
+    --editor-barra: #16224a;
+    --editor-texto: #e6ebf5;
+    --editor-comentario: #7d89a8;
+    --editor-palabra-clave: #7aa7ff;    /* function, return... */
+    --editor-funcion: #ff9a4d;          /* nombres de función */
+    --editor-cadena: #7ee2a8;           /* textos entre comillas */
+
+    /* ===== Tipografía ===== */
+    --fuente-titulo: "Unbounded", "Arial Black", sans-serif;
+    --fuente-base: "Hanken Grotesk", system-ui, "Segoe UI", sans-serif;
+    --fuente-codigo: "Martian Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+
     --tamano-base: 1rem;
     --tamano-pequeno: 0.9rem;
     --tamano-logo: 1.5rem;
-    --tamano-mensaje: 1.5rem;
+    --tamano-mensaje: 1.25rem;
+    --tamano-titulo-hero: 4.5rem;
+    --tamano-titulo-seccion: 2rem;
+    --tamano-comentario: 0.8rem;
 
-    /* Espacios y formas */
+    /* ===== Espacios y formas ===== */
+    --espacio-xs: 0.25rem;
     --espacio-s: 0.5rem;
     --espacio-m: 1rem;
     --espacio-l: 2rem;
+    --espacio-xl: 4rem;
+    --ancho-maximo: 72rem;
     --radio: 8px;
+    --radio-grande: 14px;
+
+    /* ===== Sombras ===== */
+    --sombra-dura: 4px 4px 0 var(--color-tinta);             /* la de la maqueta: botones y tarjetas */
+    --sombra-dura-hover: 6px 6px 0 var(--color-tinta);
+    --sombra-suave: 0 10px 30px rgb(15 27 61 / 0.12);        /* para el editor del hero */
 }

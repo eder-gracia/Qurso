@@ -13,8 +13,8 @@
 <body>
 
     <header>
-        <button class="boton--inicio">Iniciar sesión</button>
-        <button class="boton--registro">Registrate →</button>
+        <button class="boton boton--inicio">Iniciar sesión</button>
+        <button class="boton boton--registro">Registrate →</button>
     </header>
 
     <main class="principal">
@@ -44,11 +44,11 @@
         <h3>Hacemos algo mas que un test</h3>
         <div class="diferencia__info">Corregimos lo que hace tu codigo</div>
         <br>
-        <div class="diferencia__info">Corregimos lo que hace tu codigo</div>
+        <div class="diferencia__info">Sumas puntos, rachas y ranking</div>
         <br>
-        <div class="diferencia__info">Corregimos lo que hace tu codigo</div>
+        <div class="diferencia__info">Ejercicios de menos a mas</div>
         <br>
-        <div class="diferencia__info">Corregimos lo que hace tu codigo</div>
+        <div class="diferencia__info">Tambien pensamos en los profesores</div>
     </div>
 
     <div class="como">
